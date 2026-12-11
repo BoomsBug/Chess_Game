@@ -1,0 +1,20 @@
+
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual Environments
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache
+.coverage
